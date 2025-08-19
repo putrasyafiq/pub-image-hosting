@@ -40,7 +40,7 @@ def get_images():
         SELECT
             gs_uri
         FROM
-            `johanesa-playground-326616.putra_poc.event_images`
+            `project_id.dataset_id.table_id`
         LIMIT 100
     """
     
